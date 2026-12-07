@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.phoenix-rysing.review-queue",
+  "name": "Review Queue",
+  "version": "0.1.0",
+  "author": "Phoenix-Rysing",
+  "license": "MIT",
+  "description": "Paper icon that opens the images, videos, PDFs and pages your agents flagged for review; a dot shows when something is unread.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "activation": "on-demand",
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Review Queue",
+    "description": "Click to open the review window (rq open).",
+    "category": "AI",
+    "aliases": [
+      "review",
+      "paper"
+    ],
+    "defaultSection": "right",
+    "allowMultiple": false
+  }
+}
